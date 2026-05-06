@@ -1,0 +1,50 @@
+From: "Amazon Account Services" <account-update@amazon-support.org>
+To: <customer@gmail.com>
+Subject: Important Notice About Your Amazon Order
+Date: Wed, 10 Oct 2024 16:45:00 +0000
+Content-Type: text/html
+
+<html>
+<body>
+<div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; border: 1px solid #ddd;">
+    <div style="background: #232f3e; padding: 20px; text-align: center;">
+        <span style="color: white; font-size: 24px; font-weight: bold;">amazon</span>
+    </div>
+    
+    <div style="padding: 25px;">
+        <h2>Order Verification Required</h2>
+        
+        <p>Hello Customer,</p>
+        
+        <p>We noticed an unusual purchase attempt on your Amazon account:</p>
+        
+        <div style="background: #fafafa; padding: 15px; margin: 15px 0; border-left: 4px solid #ff9900;">
+            <p><strong>Item:</strong> Apple MacBook Pro 16"<br>
+            <strong>Amount:</strong> $2,499.00<br>
+            <strong>Shipping:</strong> International Express</p>
+        </div>
+        
+        <p>To protect your account, we need you to verify this purchase attempt.</p>
+        
+        <div style="text-align: center; margin: 20px 0;">
+            <a href="http://amazon-support.org/verify-purchase?order=AXB-78392" 
+               style="background: #ff9900; color: black; padding: 12px 25px; text-decoration: none; border-radius: 3px; display: inline-block; font-weight: bold;">
+               Review Purchase Attempt
+            </a>
+        </div>
+        
+        <p>If you did not attempt this purchase, please verify your account immediately to prevent unauthorized access.</p>
+        
+        <p>Thank you for helping us keep your account secure.</p>
+        
+        <p>Sincerely,<br>
+        Amazon Account Services</p>
+        
+        <hr style="margin: 25px 0;">
+        <p style="font-size: 12px; color: #767676;">
+            Please do not reply to this message. This email was sent from a notification-only address that cannot accept incoming email.
+        </p>
+    </div>
+</div>
+</body>
+</html>

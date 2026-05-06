@@ -1,0 +1,29 @@
+From: "GitHub Notifications" <notifications@github.com>
+To: <developer@company.com>
+Subject: [GitHub] Repository activity digest
+Date: Fri, 12 Oct 2024 08:00:00 +0000
+Content-Type: text/plain
+Message-ID: <20241012080000.12345@github.com>
+
+Hello developer,
+
+Here's your GitHub activity digest for the last 24 hours:
+
+In repository company/security-tools:
+- User security-analyst pushed 2 commits to main branch
+- User dev-team opened pull request #45: "Add new detection rules"
+- 3 new issues were reported
+
+In repository company/phishing-detection:
+- Your pull request #23 was merged
+- Build #124 completed successfully
+- Code coverage increased to 87%
+
+View all activity: https://github.com/company
+
+You're receiving this because you subscribed to repository notifications.
+To stop receiving these emails, update your notification settings: 
+https://github.com/settings/notifications
+
+Thanks,
+The GitHub Team

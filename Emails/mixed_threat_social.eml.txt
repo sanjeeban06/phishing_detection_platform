@@ -1,0 +1,57 @@
+From: "LinkedIn" <security@linkedin-notifications.com>
+To: <professional@outlook.com>
+Subject: Someone viewed your LinkedIn profile
+Date: Sun, 14 Oct 2024 13:15:00 +0000
+Content-Type: text/html
+
+<html>
+<body>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto;">
+    <div style="background: #0077b5; padding: 20px; text-align: center;">
+        <span style="color: white; font-size: 24px; font-weight: bold;">in</span>
+    </div>
+    
+    <div style="padding: 25px; background: #f3f6f8;">
+        <h2 style="color: #0077b5; margin-top: 0;">See who's viewed your profile</h2>
+        
+        <p>Hello Professional,</p>
+        
+        <p>You have 5 new profile viewers this week, including recruiters from top companies.</p>
+        
+        <div style="background: white; padding: 20px; margin: 20px 0; border-radius: 8px; border: 1px solid #e0e0e0;">
+            <p><strong>👤 Senior Recruiter at Google</strong><br>
+            <strong>👤 Hiring Manager at Microsoft</strong><br>
+            <strong>👤 Talent Acquisition at Amazon</strong></p>
+        </div>
+        
+        <p>Upgrade to LinkedIn Premium to see all your profile viewers and get insights about them.</p>
+        
+        <div style="text-align: center; margin: 25px 0;">
+            <a href="http://linkedin-notifications.com/upgrade-premium?user=professional@outlook.com" 
+               style="background: #0077b5; color: white; padding: 12px 30px; text-decoration: none; border-radius: 24px; display: inline-block; font-weight: bold;">
+               Try Premium Free for 1 Month
+            </a>
+        </div>
+        
+        <p>With Premium, you'll get:</p>
+        <ul>
+            <li>See who's viewed your profile</li>
+            <li>Get career insights</li>
+            <li>Message recruiters directly</li>
+            <li>Take online learning courses</li>
+        </ul>
+        
+        <p>The LinkedIn Team</p>
+    </div>
+    
+    <div style="background: #f3f6f8; padding: 20px; text-align: center; font-size: 12px; color: #666;">
+        <p>This email was intended for Professional User.</p>
+        <p>© 2024 LinkedIn Corporation, 1000 W Maude Ave, Sunnyvale, CA 94085.</p>
+        <p>
+            <a href="http://linkedin-notifications.com/unsubscribe" style="color: #666;">Unsubscribe</a> | 
+            <a href="http://linkedin-notifications.com/help" style="color: #666;">Help Center</a>
+        </p>
+    </div>
+</div>
+</body>
+</html>

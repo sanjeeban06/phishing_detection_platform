@@ -1,0 +1,43 @@
+From: "Security Weekly" <newsletter@securityweekly.com>
+To: <security.professional@company.com>
+Subject: Weekly Security News & Updates
+Date: Fri, 12 Oct 2024 10:30:00 +0000
+Content-Type: text/html
+
+<html>
+<body>
+<div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
+    <div style="background: #2c3e50; color: white; padding: 20px; text-align: center;">
+        <h1>Security Weekly</h1>
+        <p>Your trusted source for cybersecurity insights</p>
+    </div>
+    
+    <div style="padding: 25px; background: #f8f9fa;">
+        <h2>This Week in Security</h2>
+        
+        <h3>🔒 New Phishing Campaign Targets Financial Sector</h3>
+        <p>A sophisticated phishing campaign using advanced social engineering techniques has been targeting financial institutions. The attackers are using...</p>
+        <a href="https://securityweekly.com/articles/phishing-campaign-financial">Read more</a>
+        
+        <h3>🛡️ Zero-Day Vulnerability in Popular Web Framework</h3>
+        <p>Security researchers have discovered a critical vulnerability that could allow remote code execution. Patch immediately if you're using...</p>
+        <a href="https://securityweekly.com/articles/zero-day-web-framework">Read more</a>
+        
+        <h3>📊 Q3 2024 Threat Landscape Report</h3>
+        <p>Our comprehensive analysis of the evolving threat landscape shows a 35% increase in supply chain attacks and...</p>
+        <a href="https://securityweekly.com/reports/threat-landscape-q3-2024">Download report</a>
+        
+        <hr style="margin: 30px 0;">
+        
+        <p style="text-align: center;">
+            <a href="https://securityweekly.com/preferences" style="color: #7f8c8d; text-decoration: none;">Update preferences</a> | 
+            <a href="https://securityweekly.com/unsubscribe" style="color: #7f8c8d; text-decoration: none;">Unsubscribe</a>
+        </p>
+        
+        <p style="font-size: 12px; color: #95a5a6; text-align: center;">
+            Security Weekly LLC, 123 Cybersecurity Ave, San Francisco, CA 94105
+        </p>
+    </div>
+</div>
+</body>
+</html>

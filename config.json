@@ -1,0 +1,32 @@
+{
+    "virustotal_api_key": "",
+    "abuseipdb_api_key": "",
+    "urlscan_api_key": "",
+    "ml_model_path": "models/phishing_model.pkl",
+    "thresholds": {
+        "high_risk": 75,
+        "medium_risk": 40,
+        "suspicious_keyword_weight": 0.15,
+        "url_analysis_weight": 0.25,
+        "ml_confidence_weight": 0.30,
+        "reputation_weight": 0.20,
+        "behavioral_weight": 0.10
+    },
+    "features": {
+        "use_ml": true,
+        "use_whois": true,
+        "use_dns_analysis": true,
+        "use_ssl_analysis": true,
+        "use_behavioral_analysis": true
+    },
+    "logging": {
+        "level": "INFO",
+        "max_file_size": 10485760,
+        "backup_count": 5
+    },
+    "security": {
+        "max_file_size": 10485760,
+        "allowed_extensions": [".eml", ".msg", ".txt"],
+        "rate_limit": "100 per hour"
+    }
+}

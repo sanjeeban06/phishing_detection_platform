@@ -1,0 +1,41 @@
+From: "Microsoft Account Team" <account-security@microsoft-verify.net>
+To: <employee@company.com>
+Subject: CRITICAL: Unusual Sign-in Activity Detected
+Date: Tue, 9 Oct 2024 09:15:00 +0000
+Content-Type: text/html
+Importance: high
+
+<html>
+<body>
+<div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 600px; margin: 0 auto;">
+    <div style="background: #737373; color: white; padding: 20px;">
+        <h1 style="margin: 0;">Microsoft Account Security</h1>
+    </div>
+    
+    <div style="padding: 25px; background: #ffffff;">
+        <h2 style="color: #e81123;">Security Alert</h2>
+        
+        <p>We noticed a new sign-in to your Microsoft Account on a Windows device.</p>
+        
+        <div style="background: #fce4ec; border: 1px solid #e91e63; padding: 15px; margin: 20px 0; border-radius: 4px;">
+            <h3 style="color: #e91e63; margin-top: 0;">🛑 SUSPICIOUS ACTIVITY DETECTED</h3>
+            <p><strong>Location:</strong> Beijing, China<br>
+            <strong>Time:</strong> October 9, 2024 at 09:12 UTC<br>
+            <strong>Device:</strong> Windows 10<br>
+            <strong>IP Address:</strong> 192.168.89.123</p>
+        </div>
+        
+        <p>If this was you, you can ignore this alert. If you don't recognize this activity, please secure your account immediately.</p>
+        
+        <div style="text-align: center; margin: 30px 0;">
+            <a href="http://microsoft-verify.net/secure-account?token=x7f3k9m2&user=employee@company.com" 
+               style="background: #e81123; color: white; padding: 15px 40px; text-decoration: none; border-radius: 4px; display: inline-block; font-size: 16px; font-weight: bold;">
+               SECURE YOUR ACCOUNT
+            </a>
+        </div>
+        
+        <p style="font-size: 14px; color: #666;">This email was sent to employee@company.com. If you prefer not to receive these emails, you can <a href="http://microsoft-verify.net/unsubscribe">unsubscribe</a>.</p>
+    </div>
+</div>
+</body>
+</html>

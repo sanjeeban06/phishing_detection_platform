@@ -1,0 +1,56 @@
+From: "Bank of America Alerts" <alerts@bankofamerica-secure.net>
+To: <account.holder@email.com>
+Subject: Security Notice: Unusual Login Attempt
+Date: Sat, 13 Oct 2024 19:30:00 +0000
+Content-Type: text/html
+X-Priority: 1
+
+<html>
+<body>
+<div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; border: 1px solid #cccccc;">
+    <div style="background: #0066ff; color: white; padding: 20px;">
+        <h1 style="margin: 0; font-size: 24px;">Bank of America</h1>
+        <p style="margin: 5px 0 0 0; font-size: 14px;">Security Center</p>
+    </div>
+    
+    <div style="padding: 25px;">
+        <h2 style="color: #d9534f;">Security Alert</h2>
+        
+        <p>Dear Valued Customer,</p>
+        
+        <p>We detected a login attempt to your Bank of America account from an unrecognized device.</p>
+        
+        <div style="background: #fff3cd; border: 1px solid #ffeaa7; padding: 15px; margin: 20px 0;">
+            <p><strong>📍 Location:</strong> Moscow, Russia<br>
+            <strong>🕐 Time:</strong> October 13, 2024 at 19:28 UTC<br>
+            <strong>💻 Device:</strong> Chrome on Windows</p>
+        </div>
+        
+        <p>If this was you, no action is needed. If you don't recognize this activity, please secure your account immediately.</p>
+        
+        <div style="text-align: center; margin: 25px 0;">
+            <a href="http://bankofamerica-secure.net/verify-activity?id=BA-78342" 
+               style="background: #0066ff; color: white; padding: 12px 30px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: bold;">
+               Review Activity
+            </a>
+        </div>
+        
+        <p>For your security, we recommend:</p>
+        <ul>
+            <li>Changing your password regularly</li>
+            <li>Enabling two-factor authentication</li>
+            <li>Monitoring your account statements</li>
+        </ul>
+        
+        <p>Thank you for banking with us,</p>
+        <p>Bank of America Security Team</p>
+        
+        <hr style="margin: 20px 0;">
+        <p style="font-size: 12px; color: #666;">
+            This is an automated message. Please do not reply to this email.<br>
+            Bank of America, N.A. Member FDIC. Equal Housing Lender.
+        </p>
+    </div>
+</div>
+</body>
+</html>

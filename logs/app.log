@@ -1,0 +1,180 @@
+Client connected: dj_7H-vYvMHZlCypAAAB
+Starting email analysis at 2025-10-11 19:18:26.673476
+Analyzing email: sample_phishing.eml, Size: 1914 bytes
+Analysis completed in 0.01s - Risk: 33.349999999999994%
+Starting email analysis at 2025-10-11 19:18:42.337925
+Analyzing email: Your Academic Results.eml, Size: 17178 bytes
+Analysis completed in 0.04s - Risk: 27.599999999999998%
+Starting email analysis at 2025-10-11 19:20:53.389709
+Analyzing email: Daily Opportunities Alert from the Careers Service.eml, Size: 74987 bytes
+Analysis completed in 0.02s - Risk: 32.849999999999994%
+Client connected: 5yFKxBfLEISb-Zn1AAAB
+Client connected: GJheIU7S1-oB3nvMAAAD
+Starting email analysis at 2025-10-11 19:28:16.637308
+Analyzing email: Daily Opportunities Alert from the Careers Service.eml, Size: 74987 bytes
+Analysis completed in 0.05s - Risk: 32.849999999999994%
+Starting email analysis at 2025-10-11 19:28:27.135840
+Analyzing email: Your Academic Results.eml, Size: 17178 bytes
+Analysis completed in 0.01s - Risk: 27.599999999999998%
+Starting email analysis at 2025-10-11 19:28:35.122417
+Analyzing email: Daily Opportunities Alert from the Careers Service.eml, Size: 74987 bytes
+Analysis completed in 0.01s - Risk: 32.849999999999994%
+Starting email analysis at 2025-10-11 19:29:03.531773
+Analyzing email: sample_phishing.eml, Size: 1914 bytes
+Analysis completed in 0.00s - Risk: 33.349999999999994%
+Client disconnected: GJheIU7S1-oB3nvMAAAD
+Client connected: vDbbppCrPdE8n8u0AAAF
+Client disconnected: vDbbppCrPdE8n8u0AAAF
+Client disconnected: 5yFKxBfLEISb-Zn1AAAB
+Client connected: WUuTkTgo1Kdza80RAAAH
+Starting email analysis at 2025-10-11 20:26:09.303988
+Analyzing email: Daily Opportunities Alert from the Careers Service.eml, Size: 74987 bytes
+Analysis completed in 0.01s - Risk: 32.849999999999994%
+Starting email analysis at 2025-10-11 20:26:26.797897
+Analyzing email: Manifest_NonUFSFiles_Win64.txt, Size: 2226 bytes
+Analysis completed in 0.00s - Risk: 27.599999999999998%
+Starting email analysis at 2025-10-11 20:26:29.813130
+Analyzing email: Manifest_UFSFiles_Win64.txt, Size: 587842 bytes
+Analysis completed in 0.03s - Risk: 31.349999999999998%
+Starting email analysis at 2025-10-11 20:26:34.036846
+Analyzing email: Manifest_NonUFSFiles_Win64.txt, Size: 2226 bytes
+Analysis completed in 0.00s - Risk: 27.599999999999998%
+Starting email analysis at 2025-10-11 20:26:37.878801
+Analyzing email: Manifest_UFSFiles_Win64.txt, Size: 587842 bytes
+Analysis completed in 0.03s - Risk: 31.349999999999998%
+Starting email analysis at 2025-10-11 20:26:43.660195
+Analyzing email: Your Academic Results.eml, Size: 17178 bytes
+Analysis completed in 0.01s - Risk: 27.599999999999998%
+Starting email analysis at 2025-10-11 21:00:55.944603
+Analyzing email: sample_phishing.eml, Size: 1914 bytes
+Analysis completed in 0.01s - Risk: 33.349999999999994%
+Client disconnected: WUuTkTgo1Kdza80RAAAH
+Client connected: 0E4f_IBBckuZmZSMAAAJ
+Starting email analysis at 2025-10-11 21:13:44.453147
+Starting email analysis at 2025-10-11 21:13:55.383146
+Analyzing email: high_threat_paypal.phishing.eml.txt, Size: 2107 bytes
+Analysis completed in 0.00s - Risk: 33.349999999999994%
+Starting email analysis at 2025-10-11 21:14:00.841411
+Starting email analysis at 2025-10-11 21:14:10.735939
+Starting email analysis at 2025-10-11 21:16:46.888543
+Analyzing email: high_threat_microsoft.eml.txt, Size: 2050 bytes
+Analysis completed in 0.01s - Risk: 27.599999999999998%
+Starting email analysis at 2025-10-11 21:16:54.550108
+Analyzing email: high_threat_paypal.phishing.eml.txt, Size: 2107 bytes
+Analysis completed in 0.00s - Risk: 33.349999999999994%
+Starting email analysis at 2025-10-11 21:16:58.734806
+Analyzing email: mixed_threat_bank.eml.txt, Size: 2352 bytes
+Analysis completed in 0.01s - Risk: 29.099999999999998%
+Starting email analysis at 2025-10-11 21:17:04.239185
+Analyzing email: mixed_threat_social.eml.txt, Size: 2554 bytes
+Analysis completed in 0.00s - Risk: 27.599999999999998%
+Starting email analysis at 2025-10-11 21:17:09.178141
+Analyzing email: medium_threat_amazon.eml.txt, Size: 2102 bytes
+Analysis completed in 0.01s - Risk: 27.599999999999998%
+Starting email analysis at 2025-10-11 21:17:13.648748
+Analyzing email: low_threat_legitimate.eml.txt, Size: 937 bytes
+Analysis completed in 19.52s - Risk: 28.349999999999998%
+Starting email analysis at 2025-10-11 21:17:36.468192
+Analyzing email: low_threat_paypal_phishing.eml, Size: 1914 bytes
+Analysis completed in 0.01s - Risk: 33.349999999999994%
+Starting email analysis at 2025-10-11 21:19:17.415751
+Starting email analysis at 2025-10-11 21:22:32.615277
+Analysis completed in 210.39s - Risk: 53.349999999999994%
+Starting email analysis at 2025-10-11 21:23:28.613125
+Analyzing email: Welcome to Heathrow.eml, Size: 91352 bytes
+Client disconnected: ETXNfsBK8WTr3GnbAAAB (User: Unknown)
+User admin logged in successfully
+Client connected: sOyn1tj01576nqR5AAAD (User: admin)
+Analysis request from user: admin
+Analysis completed in 203.49s - Risk: 53.349999999999994% by admin
+Analysis request from user: admin
+Analyzing email: low_threat_newsletter.eml.txt, Size: 2143 bytes
+Analysis completed in 0.00s - Risk: 28.349999999999998% by admin
+Analysis request from user: admin
+Analyzing email: high_threat_paypal.phishing.eml.txt, Size: 2107 bytes
+Analysis completed in 0.01s - Risk: 33.349999999999994% by admin
+Client disconnected: sOyn1tj01576nqR5AAAD (User: admin)
+User admin logged in successfully
+Client connected: yrFn6Gkz6xYfH05AAAAB (User: admin)
+Analysis request from user: admin
+Analysis completed in 218.82s - Risk: 53.349999999999994% by admin
+Analysis request from user: admin
+Analyzing email: low_threat_newsletter.eml.txt, Size: 2143 bytes
+Analysis completed in 0.01s - Risk: 28.349999999999998% by admin
+Client disconnected: yrFn6Gkz6xYfH05AAAAB (User: admin)
+Client connected: 8-iUjhfiH1Im4b6tAAAD (User: admin)
+Client disconnected: 8-iUjhfiH1Im4b6tAAAD (User: admin)
+Client connected: tzB_1i2qxWSAU91UAAAF (User: admin)
+User admin logged in successfully
+Client connected: 3AueYIFgbQDgJQzFAAAD (User: admin)
+Analysis request from user: admin
+Analyzing email: high_threat_paypal.phishing.eml.txt, Size: 2107 bytes
+Analysis completed in 0.01s - Risk: 33.349999999999994% by admin
+Analysis request from user: admin
+Analyzing email: AI 101_ What's New in World Models_.eml, Size: 67020 bytes
+Analysis completed in 42.10s - Risk: 52.18333333333334% by admin
+Analysis request from user: admin
+Analyzing email: Welcome to Heathrow.eml, Size: 91352 bytes
+Analysis completed in 316.05s - Risk: 52.599999999999994% by admin
+Client disconnected: _g8VKV3eokAQ7BzjAAAB (User: Unknown)
+Client disconnected: 3AueYIFgbQDgJQzFAAAD (User: admin)
+Client connected: SwPtuf6TmVJeOZZjAAAG (User: admin)
+Client disconnected: XyHqhI9n6PpzZ2wLAAAH (User: Unknown)
+Client disconnected: SwPtuf6TmVJeOZZjAAAG (User: admin)
+Client connected: kFDg54Fi3zI-pznsAAAL (User: admin)
+Client disconnected: kFDg54Fi3zI-pznsAAAL (User: admin)
+Client disconnected: lnSAFOaPT194Ta0yAAAK (User: Unknown)
+Client connected: CFkfJcsiKdiG5QX8AAAO (User: admin)
+User viewer logged in successfully
+Client connected: M6e3CsKLh2CjFPRdAAAB (User: viewer)
+Client disconnected: M6e3CsKLh2CjFPRdAAAB (User: viewer)
+Failed login attempt for user: analyst
+User analyst logged in successfully
+Client connected: 6ZKXd7Ogxh304OyCAAAD (User: analyst)
+Analysis request from user: analyst
+Analyzing email: high_threat_paypal.phishing.eml.txt, Size: 2107 bytes
+Analysis completed in 0.04s - Risk: 33.349999999999994% by analyst
+Analysis request from user: analyst
+Analyzing email: Daily Opportunities Alert from the Careers Service.eml, Size: 74987 bytes
+Analysis completed in 0.01s - Risk: 32.849999999999994% by analyst
+Analysis request from user: analyst
+Analyzing email: Welcome to Heathrow.eml, Size: 91352 bytes
+Analysis request from user: analyst
+Analysis completed in 201.76s - Risk: 53.349999999999994% by analyst
+Analysis completed in 291.32s - Risk: 52.599999999999994% by analyst
+Client disconnected: 6ZKXd7Ogxh304OyCAAAD (User: analyst)
+Client connected: PlnWRw1GynX4oNl3AAAF (User: analyst)
+User admin logged in successfully
+Client connected: P5WxtDbvi0x0q85NAAAB (User: admin)
+Analysis request from user: admin
+Analyzing email: high_threat_microsoft.eml.txt, Size: 2050 bytes
+Analysis completed in 0.01s - Risk: 27.599999999999998% by admin
+Client disconnected: _bBb5PScucnd3URYAAAB (User: Unknown)
+User admin logged in successfully
+Client connected: _1YikTlYnX-gDclSAAAD (User: admin)
+Analysis request from user: admin
+Analyzing email: high_threat_microsoft.eml.txt, Size: 2050 bytes
+Analysis completed in 0.00s - Risk: 27.599999999999998% by admin
+Analysis request from user: admin
+Analysis completed in 218.83s - Risk: 53.349999999999994% by admin
+Analysis request from user: admin
+Analyzing email: Welcome to Heathrow.eml, Size: 91352 bytes
+Analysis completed in 530.71s - Risk: 52.599999999999994% by admin
+Client disconnected: _1YikTlYnX-gDclSAAAD (User: admin)
+Client connected: UKSdLzsp9V0LZRWqAAAF (User: admin)
+Client disconnected: UKSdLzsp9V0LZRWqAAAF (User: admin)
+Client connected: CMrdPUac8mJWExyXAAAH (User: admin)
+Client disconnected: CMrdPUac8mJWExyXAAAH (User: admin)
+Client connected: aOd5eJIOu2l6vIWHAAAJ (User: admin)
+Client disconnected: aOd5eJIOu2l6vIWHAAAJ (User: admin)
+Client connected: xMRDrxqHA3NXjSxRAAAL (User: admin)
+User admin logged in successfully
+Client connected: OXf_NVVAun-CCdv3AAAB (User: admin)
+Analysis request from user: admin
+Analyzing email: low_threat_legitimate.eml.txt, Size: 937 bytes
+Analysis completed in 13.58s - Risk: 28.349999999999998% by admin
+Client disconnected: OXf_NVVAun-CCdv3AAAB (User: admin)
+User admin logged in successfully
+Client connected: 06swK-uqM5WNuGxzAAAD (User: admin)
+Analysis request from user: admin
+User admin logged in successfully

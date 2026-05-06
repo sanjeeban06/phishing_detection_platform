@@ -1,0 +1,47 @@
+From: "PayPal Security" <security@paypal-security.com>
+To: <user@company.com>
+Subject: URGENT: Your Account Has Been Limited!
+Date: Mon, 8 Oct 2024 14:30:00 +0000
+Content-Type: text/html
+X-Priority: 1
+
+<html>
+<body>
+<div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
+    <div style="background: #003087; color: white; padding: 20px; text-align: center;">
+        <img src="http://paypal-security.com/images/logo.png" alt="PayPal" style="height: 40px;">
+        <h1>Security Center Alert</h1>
+    </div>
+    
+    <div style="padding: 20px; background: #f9f9f9;">
+        <h2 style="color: #d9534f;">IMMEDIATE ACTION REQUIRED</h2>
+        <p>Dear Valued Customer,</p>
+        
+        <p>We have detected unusual login activity on your PayPal account from a new device in Ukraine. 
+        For your security, we have temporarily limited your account access.</p>
+        
+        <div style="background: #fff3cd; border-left: 4px solid #ffc107; padding: 12px; margin: 15px 0;">
+            <strong>⚠️ SECURITY NOTICE:</strong> You must verify your identity within 24 hours to prevent permanent account suspension.
+        </div>
+        
+        <div style="text-align: center; margin: 25px 0;">
+            <a href="http://paypal-security.com/verify?id=58392&session=abc123" 
+               style="background: #0070ba; color: white; padding: 12px 30px; text-decoration: none; border-radius: 4px; display: inline-block; font-weight: bold;">
+               VERIFY YOUR IDENTITY NOW
+            </a>
+        </div>
+        
+        <p>If you did not attempt to access your account from Ukraine, please contact our security team immediately.</p>
+        
+        <p><strong>Note:</strong> This is an automated message. Please do not reply to this email.</p>
+        
+        <p>Sincerely,<br>
+        PayPal Security Team</p>
+    </div>
+    
+    <div style="background: #333; color: white; padding: 15px; text-align: center; font-size: 12px;">
+        <p>Copyright © 2024 PayPal. All rights reserved.</p>
+    </div>
+</div>
+</body>
+</html>
